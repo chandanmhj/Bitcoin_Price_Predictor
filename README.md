@@ -1,5 +1,7 @@
 <h1 align="center">Bitcoin Price Predictor</h1>
 
+Follow Bitcoin market data from Binance through Kafka and Spark to a price prediction model.
+
 <p align="center">
   Live Bitcoin prices from Binance, streamed through Kafka, processed in Spark, and shown on a Streamlit dashboard with a price prediction.
 </p>
